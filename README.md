@@ -49,7 +49,7 @@ Gosto de trabalhar com **arquitetura bem estruturada**, **código limpo** e **al
 ## 📫 Contato
 
 📍 Santa Catarina, Brasil  
-💼 [LinkedIn]([https://linkedin.com/in/seu-perfil](https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile))  
+💼 [LinkedIn](https://www.linkedin.com/in/guilherme-naumann-649908233)  
 📧 guilherme.naumann22@gmail.com  
 
 ---
